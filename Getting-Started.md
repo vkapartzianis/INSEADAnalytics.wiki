@@ -2,7 +2,7 @@
 
 Go with the default options, in every step below, unless otherwise stated. **Note**: although R and Git are required for proper operation of RStudio, we won't be using them individually.
 
-1. Download and install R. For Windows, select "install R for the first time" when prompted with additional options.<br>
+1. Download and install R. For Windows, select "install R for the first time" when presented with additional options.<br>
    https://cloud.r-project.org/
 
 2. Download and install Git.<br>
@@ -14,7 +14,7 @@ Go with the default options, in every step below, unless otherwise stated. **Not
 4. Create an account on Github. You can skip this step if you already have such an account.<br>
    https://github.com/join
 
-<br><br>
+<br>
 ## Set up your own copy of the course
 
 This is a two-step process. You have to "fork" (clone) the course on Github, and then create a local copy of your forked project.
@@ -35,10 +35,10 @@ Go to the project home at https://github.com/InseadDataAnalytics/INSEADAnalytics
 3. Click "Git" for the version control option.<br><br>
    ![image](https://cloud.githubusercontent.com/assets/1918344/21047949/5235882a-be15-11e6-9f4e-b39b7f109106.png)
 
-4. Enter the url of your forked project, as noted earlier, and click "Create Project".
+4. Enter the url of your forked project, as noted earlier, and click "Create Project".<br>
    ![image](https://cloud.githubusercontent.com/assets/1918344/21047978/7b37d444-be15-11e6-8c2a-02b4b61ced90.png)
 
-<br><br>
+<br>
 ## Commit your first R script
 
 We'll be working in Rstudio from now on.

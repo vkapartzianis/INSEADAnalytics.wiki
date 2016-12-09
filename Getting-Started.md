@@ -35,7 +35,7 @@ Go to the project home at https://github.com/InseadDataAnalytics/INSEADAnalytics
 3. Click "Git" for the version control option.<br><br>
    ![image](https://cloud.githubusercontent.com/assets/1918344/21047949/5235882a-be15-11e6-9f4e-b39b7f109106.png)
 
-4. Enter the url of your forked project, as noted earlier, and click "Create Project". **Note** The path `~/R` represents a folder under "My Documents" on Windows and your home folder on OSX.<br>΄<br>
+4. Enter the url of your forked project, as noted earlier, and click "Create Project". **Note** The path `~/R` represents a folder under "My Documents" on Windows and your home folder on OSX.<br><br>
    ![image](https://cloud.githubusercontent.com/assets/1918344/21047978/7b37d444-be15-11e6-8c2a-02b4b61ced90.png)
 
 <br>

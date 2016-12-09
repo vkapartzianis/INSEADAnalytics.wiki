@@ -14,6 +14,7 @@ Go with the default options, in every step below, unless otherwise stated. **Not
 4. Create an account on Github. You can skip this step if you already have such an account.<br>
    https://github.com/join
 
+<br><br>
 ## Set up your own copy of the course
 
 This is a two-step process. You have to "fork" (clone) the course on Github, and then create a local copy of your forked project.
@@ -21,7 +22,7 @@ This is a two-step process. You have to "fork" (clone) the course on Github, and
 ### Fork the course on Github
 
 Go to the project home at https://github.com/InseadDataAnalytics/INSEADAnalytics and click "Fork" at the top left corner. Note the url of your forked project at this point, it should be in the form of `https://github.com/<username>/INSEADAnalytics`.<br><br>
-![image](https://cloud.githubusercontent.com/assets/1918344/21047747/481cd66e-be14-11e6-82fb-079743efd3f1.png)
+![image](https://cloud.githubusercontent.com/assets/1918344/21057275/aa40a546-be41-11e6-90d0-c2da000081af.png)
 
 ### Create a local copy in RStudio
 
@@ -37,6 +38,7 @@ Go to the project home at https://github.com/InseadDataAnalytics/INSEADAnalytics
 4. Enter the url of your forked project, as noted earlier, and click "Create Project".
    ![image](https://cloud.githubusercontent.com/assets/1918344/21047978/7b37d444-be15-11e6-8c2a-02b4b61ced90.png)
 
+<br><br>
 ## Commit your first R script
 
 We'll be working in Rstudio from now on.

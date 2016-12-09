@@ -1,6 +1,6 @@
 ## Set up your work environment
 
-Go with the default options, in every step below, unless otherwise stated.
+Go with the default options, in every step below, unless otherwise stated. **Note**: although R and Git are required for proper operation of RStudio, we won't be using them individually.
 
 1. Download and install R. For Windows, select "install R for the first time" when prompted with additional options.<br>
    https://cloud.r-project.org/
